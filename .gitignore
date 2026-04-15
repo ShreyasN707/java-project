@@ -1,0 +1,27 @@
+# Android build artifacts
+build/
+app/build/
+
+# Android SDK (should never be in git)
+android-sdk/
+
+# Gradle caches
+.gradle/
+gradle.zip
+
+# Local config (machine-specific)
+local.properties
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Keys and signing (NEVER commit)
+*.jks
+*.keystore
+
+# OS files
+.DS_Store
+Thumbs.db
