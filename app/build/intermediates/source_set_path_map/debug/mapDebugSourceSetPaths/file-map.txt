@@ -1,0 +1,34 @@
+com.budgetplanner.smart.app-drawerlayout-1.1.1-0 /home/zoro/.gradle/caches/9.3.1/transforms/04ab658e5c6804e7ceb5e84b890b6e28/transformed/drawerlayout-1.1.1/res
+com.budgetplanner.smart.app-jetified-viewpager2-1.0.0-1 /home/zoro/.gradle/caches/9.3.1/transforms/0d624812739ed7fcf1ddc5233dc17e44/transformed/jetified-viewpager2-1.0.0/res
+com.budgetplanner.smart.app-jetified-lifecycle-viewmodel-savedstate-2.6.1-2 /home/zoro/.gradle/caches/9.3.1/transforms/0fcf5a42aaa44de011623e3e06396818/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.1/res
+com.budgetplanner.smart.app-fragment-1.3.6-3 /home/zoro/.gradle/caches/9.3.1/transforms/11ef8e9b8fce653e86d2a6c54d2be284/transformed/fragment-1.3.6/res
+com.budgetplanner.smart.app-core-runtime-2.2.0-4 /home/zoro/.gradle/caches/9.3.1/transforms/1453df412b822b6e51bcc54edba7b7a3/transformed/core-runtime-2.2.0/res
+com.budgetplanner.smart.app-lifecycle-livedata-2.6.1-5 /home/zoro/.gradle/caches/9.3.1/transforms/14a31b343cb968c25e2cf1fd8c2c954f/transformed/lifecycle-livedata-2.6.1/res
+com.budgetplanner.smart.app-jetified-savedstate-1.2.1-6 /home/zoro/.gradle/caches/9.3.1/transforms/18b0b424dda33ab0852941fbc4f3acfc/transformed/jetified-savedstate-1.2.1/res
+com.budgetplanner.smart.app-material-1.11.0-7 /home/zoro/.gradle/caches/9.3.1/transforms/23a6de4dc54328b19ef882f8ac10ef12/transformed/material-1.11.0/res
+com.budgetplanner.smart.app-cardview-1.0.0-8 /home/zoro/.gradle/caches/9.3.1/transforms/24be7ca4b4377e6c2ef9de5e9d44bcac/transformed/cardview-1.0.0/res
+com.budgetplanner.smart.app-jetified-emoji2-1.2.0-9 /home/zoro/.gradle/caches/9.3.1/transforms/29620a78856b86432971c37c3a7a5579/transformed/jetified-emoji2-1.2.0/res
+com.budgetplanner.smart.app-jetified-profileinstaller-1.3.0-10 /home/zoro/.gradle/caches/9.3.1/transforms/5cad149f0c0ac6578a798d268532b81e/transformed/jetified-profileinstaller-1.3.0/res
+com.budgetplanner.smart.app-jetified-lifecycle-process-2.6.1-11 /home/zoro/.gradle/caches/9.3.1/transforms/77bfb4fcef26cc5cb6bab685ebadf4b5/transformed/jetified-lifecycle-process-2.6.1/res
+com.budgetplanner.smart.app-jetified-startup-runtime-1.1.1-12 /home/zoro/.gradle/caches/9.3.1/transforms/783ca9aba851aa9814ed2db661084de3/transformed/jetified-startup-runtime-1.1.1/res
+com.budgetplanner.smart.app-constraintlayout-2.1.4-13 /home/zoro/.gradle/caches/9.3.1/transforms/7d9c4a887b9f3cd808aefc86e7b59458/transformed/constraintlayout-2.1.4/res
+com.budgetplanner.smart.app-core-1.9.0-14 /home/zoro/.gradle/caches/9.3.1/transforms/856ff0ba534dc1db3fb995b3521b56ea/transformed/core-1.9.0/res
+com.budgetplanner.smart.app-lifecycle-viewmodel-2.6.1-15 /home/zoro/.gradle/caches/9.3.1/transforms/8c4fb6347f947c1dffed332002478353/transformed/lifecycle-viewmodel-2.6.1/res
+com.budgetplanner.smart.app-transition-1.2.0-16 /home/zoro/.gradle/caches/9.3.1/transforms/8cb5a4fa51c07f4621391ffea0668efd/transformed/transition-1.2.0/res
+com.budgetplanner.smart.app-coordinatorlayout-1.1.0-17 /home/zoro/.gradle/caches/9.3.1/transforms/9736a75b8891e338c763a8433e94c928/transformed/coordinatorlayout-1.1.0/res
+com.budgetplanner.smart.app-jetified-activity-1.8.0-18 /home/zoro/.gradle/caches/9.3.1/transforms/995c95d21f9fd198f6fca8b1f82a64b7/transformed/jetified-activity-1.8.0/res
+com.budgetplanner.smart.app-appcompat-1.6.1-19 /home/zoro/.gradle/caches/9.3.1/transforms/9adb4699f0bc281fae52b6dd347048b8/transformed/appcompat-1.6.1/res
+com.budgetplanner.smart.app-jetified-core-ktx-1.9.0-20 /home/zoro/.gradle/caches/9.3.1/transforms/a4d90d40d136c44efb96847b73526d0c/transformed/jetified-core-ktx-1.9.0/res
+com.budgetplanner.smart.app-recyclerview-1.1.0-21 /home/zoro/.gradle/caches/9.3.1/transforms/a683880c0f25111f546bdfa7afd3d116/transformed/recyclerview-1.1.0/res
+com.budgetplanner.smart.app-lifecycle-livedata-core-2.6.1-22 /home/zoro/.gradle/caches/9.3.1/transforms/b300f09fa03b73e320ce963f92fe9c3c/transformed/lifecycle-livedata-core-2.6.1/res
+com.budgetplanner.smart.app-jetified-appcompat-resources-1.6.1-23 /home/zoro/.gradle/caches/9.3.1/transforms/cd898ff4cb50743c9ce3ba86cbb14af4/transformed/jetified-appcompat-resources-1.6.1/res
+com.budgetplanner.smart.app-lifecycle-runtime-2.6.1-24 /home/zoro/.gradle/caches/9.3.1/transforms/dbb70980d7a8a3ace76737e64fd94ebc/transformed/lifecycle-runtime-2.6.1/res
+com.budgetplanner.smart.app-jetified-emoji2-views-helper-1.2.0-25 /home/zoro/.gradle/caches/9.3.1/transforms/efae7d9661b93220f51ac44897d7fe74/transformed/jetified-emoji2-views-helper-1.2.0/res
+com.budgetplanner.smart.app-jetified-annotation-experimental-1.3.0-26 /home/zoro/.gradle/caches/9.3.1/transforms/ffb03d8af1a61785a1500b499b843166/transformed/jetified-annotation-experimental-1.3.0/res
+com.budgetplanner.smart.app-pngs-27 /home/zoro/Downloads/fucking java/SmartBudgetPlanner/app/build/generated/res/pngs/debug
+com.budgetplanner.smart.app-resValues-28 /home/zoro/Downloads/fucking java/SmartBudgetPlanner/app/build/generated/res/resValues/debug
+com.budgetplanner.smart.app-packageDebugResources-29 /home/zoro/Downloads/fucking java/SmartBudgetPlanner/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.budgetplanner.smart.app-packageDebugResources-30 /home/zoro/Downloads/fucking java/SmartBudgetPlanner/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.budgetplanner.smart.app-debug-31 /home/zoro/Downloads/fucking java/SmartBudgetPlanner/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.budgetplanner.smart.app-debug-32 /home/zoro/Downloads/fucking java/SmartBudgetPlanner/app/src/debug/res
+com.budgetplanner.smart.app-main-33 /home/zoro/Downloads/fucking java/SmartBudgetPlanner/app/src/main/res

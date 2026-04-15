@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand LUX Palette (Electric Indigo) -->
+    <color name="primary_lux">#6366F1</color>
+    <color name="primary_lux_variant">#4F46E5</color>
+    <color name="primary_lux_dark">#4338CA</color>
+    
+    <!-- Accent LUX Palette -->
+    <color name="accent_emerald">#10B981</color> <!-- Safe -->
+    <color name="accent_gold">#F59E0B</color>     <!-- Warning -->
+    <color name="accent_rose">#EF4444</color>     <!-- Danger -->
+    <color name="accent_sky">#0EA5E9</color>      <!-- Info -->
+    
+    <!-- Light LUX Surface -->
+    <color name="light_bg_main">#F8FAFC</color>
+    <color name="light_card_main">#FFFFFF</color>
+    <color name="light_txt_primary">#0F172A</color>
+    <color name="light_txt_secondary">#475569</color>
+    <color name="light_stroke">#E2E8F0</color>
+    
+    <!-- Dark LUX Surface (Midnight depth) -->
+    <color name="dark_bg_main">#020617</color>
+    <color name="dark_card_main">#0F172A</color>
+    <color name="dark_txt_primary">#F8FAFC</color>
+    <color name="dark_txt_secondary">#94A3B8</color>
+    <color name="dark_stroke">#1E293B</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

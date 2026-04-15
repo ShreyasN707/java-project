@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base Material 3 Theme -->
+    <style name="Theme.SmartBudgetPlanner" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary Palette -->
+        <item name="colorPrimary">@color/primary_lux</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primary_lux_variant</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        
+        <!-- Surface Palette -->
+        <item name="android:windowBackground">@color/light_bg_main</item>
+        <item name="colorSurface">@color/light_card_main</item>
+        <item name="colorOnSurface">@color/light_txt_primary</item>
+        <item name="colorSurfaceVariant">@color/light_stroke</item>
+        
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@color/light_bg_main</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
